@@ -7,11 +7,11 @@
     "TAYGUN-Portfolio"
   ],
   "bytes": {
-    "TypeScript": 198133,
-    "Python": 180138,
-    "Solidity": 91310,
+    "Python": 321307,
+    "TypeScript": 225861,
+    "Solidity": 148853,
     "JavaScript": 2601,
-    "PowerShell": 1688,
+    "PowerShell": 2016,
     "CSS": 663
   },
   "subtracted": [
@@ -19,21 +19,21 @@
       "repo": "launchpad",
       "path": "packages/shared/src/abis.ts",
       "language": "TypeScript",
-      "bytes": 52193
+      "bytes": 56517
     }
   ],
   "card": [
     {
-      "name": "TypeScript",
-      "percent": 41.8
+      "name": "Python",
+      "percent": 45.8
     },
     {
-      "name": "Python",
-      "percent": 38.0
+      "name": "TypeScript",
+      "percent": 32.2
     },
     {
       "name": "Solidity",
-      "percent": 19.2
+      "percent": 21.2
     },
     {
       "name": "Other",
@@ -42,8 +42,8 @@
         "PowerShell",
         "CSS"
       ],
-      "percent": 1.0
+      "percent": 0.8
     }
   ],
-  "updated": "2026-11-12"
+  "updated": "2026-11-16"
 }
