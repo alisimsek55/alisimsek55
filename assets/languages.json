@@ -3,12 +3,13 @@
   "repos": [
     "bean-leaf-disease-cnn",
     "el-yuz-takibi",
+    "kripto-sinyal",
     "launchpad",
     "TAYGUN-Portfolio"
   ],
   "bytes": {
-    "Python": 321307,
-    "TypeScript": 225861,
+    "Python": 709559,
+    "TypeScript": 227144,
     "Solidity": 148853,
     "JavaScript": 2601,
     "PowerShell": 2016,
@@ -25,15 +26,15 @@
   "card": [
     {
       "name": "Python",
-      "percent": 45.8
+      "percent": 65.1
     },
     {
       "name": "TypeScript",
-      "percent": 32.2
+      "percent": 20.8
     },
     {
       "name": "Solidity",
-      "percent": 21.2
+      "percent": 13.6
     },
     {
       "name": "Other",
@@ -42,8 +43,8 @@
         "PowerShell",
         "CSS"
       ],
-      "percent": 0.8
+      "percent": 0.5
     }
   ],
-  "updated": "2026-11-16"
+  "updated": "2026-11-23"
 }
