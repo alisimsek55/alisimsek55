@@ -101,7 +101,7 @@
 <text x="438.4" y="378.5" textLength="338.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#c18)"><tspan fill="#e0af68">Open&#160;to:</tspan><tspan fill="#3b4a6b">&#160;.....&#160;</tspan><tspan fill="#c0caf5">software&#160;engineering&#160;internships</tspan></text>
 <text x="438.4" y="412.5" textLength="309.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c20)"><tspan fill="#9ece6a">#&#160;GitHub&#160;Stats&#160;</tspan><tspan fill="#3b4a6b">----------------------------</tspan></text>
 <text x="438.4" y="446.5" textLength="115.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c22)"><tspan fill="#e0af68">Repos:</tspan><tspan fill="#3b4a6b">&#160;.......&#160;</tspan><tspan fill="#c0caf5">6</tspan></text>
-<text x="438.4" y="463.5" textLength="223.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c23)"><tspan fill="#e0af68">Followers:</tspan><tspan fill="#3b4a6b">&#160;...&#160;</tspan><tspan fill="#c0caf5">1&#160;|&#160;Following:&#160;2</tspan></text>
+<text x="438.4" y="463.5" textLength="223.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c23)"><tspan fill="#e0af68">Followers:</tspan><tspan fill="#3b4a6b">&#160;...&#160;</tspan><tspan fill="#c0caf5">0&#160;|&#160;Following:&#160;2</tspan></text>
 <rect x="438.4" y="467.5" width="7.2" height="14.0" fill="#7dcfff" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01;0.5;0.51" dur="1s" begin="7.67s" repeatCount="indefinite"/></rect>
 </g>
 </svg>
