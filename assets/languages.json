@@ -1,6 +1,7 @@
 {
   "user": "alisimsek55",
   "repos": [
+    "bank-marketing-ml-classification",
     "bean-leaf-disease-cnn",
     "el-yuz-takibi",
     "kripto-sinyal",
@@ -8,7 +9,7 @@
     "TAYGUN-Portfolio"
   ],
   "bytes": {
-    "Python": 709559,
+    "Python": 868348,
     "TypeScript": 227144,
     "Solidity": 148853,
     "JavaScript": 2601,
@@ -26,15 +27,15 @@
   "card": [
     {
       "name": "Python",
-      "percent": 65.1
+      "percent": 69.5
     },
     {
       "name": "TypeScript",
-      "percent": 20.8
+      "percent": 18.2
     },
     {
       "name": "Solidity",
-      "percent": 13.6
+      "percent": 11.9
     },
     {
       "name": "Other",
@@ -43,8 +44,8 @@
         "PowerShell",
         "CSS"
       ],
-      "percent": 0.5
+      "percent": 0.4
     }
   ],
-  "updated": "2026-11-23"
+  "updated": "2026-12-14"
 }
