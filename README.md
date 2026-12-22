@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 
 <sub>The TAYGUN film: 79 seconds, 1080p, with sound. A Blender render of the CAD model, not flight footage.</sub>
 
-- **Found a bug in PX4, the open-source autopilot.** In v1.18.0, a fixed-wing aircraft switched from Mission to Offboard flew along a line from latitude 0, longitude 0. I traced the cause and reported it with three simulation logs; the fix was [merged into PX4](https://github.com/PX4/PX4-Autopilot/pull/30271) ([my report](https://github.com/PX4/PX4-Autopilot/issues/30130)).
+- **Found a bug in PX4, the open-source autopilot.** In v1.18.0, a fixed-wing aircraft switched from Mission to Offboard flew along a line from latitude 0, longitude 0. I traced the cause and reported it with three simulation logs; the fix was [merged into PX4](https://github.com/PX4/PX4-Autopilot/pull/30271) ([my report](https://github.com/PX4/PX4-Autopilot/issues/30130)). [A small C++ check](https://github.com/alisimsek55/px4-log-regression) now catches that bug in a flight log and fails CI if it is there.
 - **800+ automated Python tests** run in CI on every push to the flight software.
 - **PX4, Gazebo and QGroundControl working together over MAVLink**, with takeoff, return-to-launch and landing scenarios tested in simulation.
 - **Camera feed to Python**: detection and tracking experiments on a virtual target in Gazebo.
@@ -42,7 +42,7 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
   </tr>
 </table>
 
-`PX4 SITL` `Gazebo` `ROS 2` `MAVLink` `QGroundControl` `Python` `OpenCV`  
+`PX4 SITL` `Gazebo` `ROS 2` `MAVLink` `QGroundControl` `Python` `C++` `OpenCV`  
 **[See the TAYGUN repo](https://github.com/alisimsek55/TAYGUN-Portfolio)** (the flight code itself is in a private team repo)
 
 ## Launchpad, a token launch platform

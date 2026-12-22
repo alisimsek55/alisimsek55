@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 
 <sub>TAYGUN filmi: 79 saniye, 1080p, sesli. CAD modelinin Blender render'ı, uçuş görüntüsü değil.</sub>
 
-- **Açık kaynak otopilot PX4'te bir hata buldum.** v1.18.0'da Mission modundan Offboard'a geçen sabit kanatlı uçak, enlem 0 boylam 0 noktasından gelen bir çizgiyi izliyordu. Nedenini bulup üç simülasyon loguyla bildirdim; düzeltme [PX4'ün ana koduna alındı](https://github.com/PX4/PX4-Autopilot/pull/30271) ([raporum](https://github.com/PX4/PX4-Autopilot/issues/30130)).
+- **Açık kaynak otopilot PX4'te bir hata buldum.** v1.18.0'da Mission modundan Offboard'a geçen sabit kanatlı uçak, enlem 0 boylam 0 noktasından gelen bir çizgiyi izliyordu. Nedenini bulup üç simülasyon loguyla bildirdim; düzeltme [PX4'ün ana koduna alındı](https://github.com/PX4/PX4-Autopilot/pull/30271) ([raporum](https://github.com/PX4/PX4-Autopilot/issues/30130)). [Küçük bir C++ testi](https://github.com/alisimsek55/px4-log-regression) artık bu hatayı uçuş logunda yakalıyor ve CI'ı durduruyor.
 - **800'den fazla otomatik Python testi**, uçuş yazılımına her push'ta CI'da çalışıyor.
 - **PX4, Gazebo ve QGroundControl MAVLink üzerinden birlikte çalışıyor**; kalkış, eve dönüş ve iniş senaryolarını simülasyonda test ettim.
 - **Kamera görüntüsünü Python'da işliyorum**: Gazebo'daki sanal hedefle algılama ve takip denemeleri.
@@ -42,7 +42,7 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
   </tr>
 </table>
 
-`PX4 SITL` `Gazebo` `ROS 2` `MAVLink` `QGroundControl` `Python` `OpenCV`  
+`PX4 SITL` `Gazebo` `ROS 2` `MAVLink` `QGroundControl` `Python` `C++` `OpenCV`  
 **[TAYGUN reposuna bak](https://github.com/alisimsek55/TAYGUN-Portfolio)** (uçuş kodu ekibin özel reposunda)
 
 ## Launchpad, token çıkarma platformu
