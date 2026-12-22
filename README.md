@@ -17,7 +17,9 @@
 My capstone and TEKNOFEST team project. I work on flight simulation and software integration.
 
 <!-- film -->
-<a href="https://cdn.jsdelivr.net/gh/alisimsek55/TAYGUN-Portfolio@main/media/taygun-film-1080p.mp4"><img src="https://raw.githubusercontent.com/alisimsek55/TAYGUN-Portfolio/main/media/poster.jpg" width="100%" alt="Watch the TAYGUN film in 1080p, 79 seconds"></a>
+
+https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
+
 <!-- /film -->
 
 <sub>The TAYGUN film: 79 seconds, 1080p, with sound. A Blender render of the CAD model, not flight footage.</sub>

@@ -17,7 +17,9 @@
 Bitirme ve TEKNOFEST ekip projemiz. Ben uçuş simülasyonu ve yazılım entegrasyonu tarafındayım.
 
 <!-- film -->
-<a href="https://cdn.jsdelivr.net/gh/alisimsek55/TAYGUN-Portfolio@main/media/taygun-film-1080p.mp4"><img src="https://raw.githubusercontent.com/alisimsek55/TAYGUN-Portfolio/main/media/poster.jpg" width="100%" alt="TAYGUN filmini 1080p izle, 79 saniye"></a>
+
+https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
+
 <!-- /film -->
 
 <sub>TAYGUN filmi: 79 saniye, 1080p, sesli. CAD modelinin Blender render'ı, uçuş görüntüsü değil.</sub>
