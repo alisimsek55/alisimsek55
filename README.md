@@ -1,89 +1,90 @@
-<p align="center"><img src="https://raw.githubusercontent.com/alisimsek55/alisimsek55/main/assets/terminal.svg?v=4" alt="Terminal-style card: my black cat drawn in ASCII next to a neofetch-style summary" width="100%"></p>
+<p align="center"><img src="assets/hero.webp" width="100%" alt="Ali Şimşek, Software Engineering student. The TAYGUN aircraft separates into its 501 parts and comes back together."></p>
 
-# Hi, I'm Ali Şimşek
+<p align="center">
+  Final-year Software Engineering student at OSTİM Technical University, Ankara (graduating 2027).<br>
+  <b>Open to software engineering internships and junior roles.</b>
+</p>
 
-Final-year Software Engineering student at **OSTİM Technical University** (Ankara, graduating 2027).
-I build full-stack web apps and smart contracts, work on UAV simulation for my capstone, and do computer vision in Python.
-I use AI-assisted development (Claude Code) in my daily workflow, and every public project here ships with tests and CI.
-**Open to software engineering internships.**
+<p align="center">
+  <a href="https://www.linkedin.com/in/ali-%C5%9Fim%C5%9Fek-701a88294">LinkedIn</a> ·
+  <a href="https://github.com/PX4/PX4-Autopilot/issues/30130">PX4 bug report</a> ·
+  <a href="https://launchpad-cyan-nu.vercel.app">Launchpad demo</a> ·
+  <a href="README.tr.md">Türkçe</a>
+</p>
 
-[Launchpad live demo](https://launchpad-cyan-nu.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ali-%C5%9Fim%C5%9Fek-701a88294)
+## TAYGUN, a fixed-wing UAV
 
-## Featured projects
+My capstone and TEKNOFEST team project. I work on flight simulation and software integration.
 
-### [Launchpad](https://github.com/alisimsek55/launchpad) · [Live demo (testnet)](https://launchpad-cyan-nu.vercel.app)
+<!-- film -->
+<a href="https://github.com/alisimsek55/TAYGUN-Portfolio/blob/main/media/taygun-film-1080p.mp4"><img src="https://raw.githubusercontent.com/alisimsek55/TAYGUN-Portfolio/main/media/poster.jpg" width="100%" alt="Watch the TAYGUN film in 1080p, 79 seconds"></a>
+<!-- /film -->
+
+<sub>The TAYGUN film: 79 seconds, 1080p, with sound. A Blender render of the CAD model, not flight footage.</sub>
+
+- **Found a bug in PX4, the open-source autopilot.** In v1.18.0, a fixed-wing aircraft switched from Mission to Offboard flew along a line from latitude 0, longitude 0. I traced the cause and reported it with three simulation logs; the fix was [merged into PX4](https://github.com/PX4/PX4-Autopilot/pull/30271) ([my report](https://github.com/PX4/PX4-Autopilot/issues/30130)).
+- **800+ automated Python tests** run in CI on every push to the flight software.
+- **PX4, Gazebo and QGroundControl working together over MAVLink**, with takeoff, return-to-launch and landing scenarios tested in simulation.
+- **Camera feed to Python**: detection and tracking experiments on a virtual target in Gazebo.
+
+<table>
+  <tr>
+    <td width="33%"><img src="https://raw.githubusercontent.com/alisimsek55/TAYGUN-Portfolio/main/media/flight-controller.webp" alt="Cube Orange+ flight controller"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/alisimsek55/TAYGUN-Portfolio/main/media/airframe.webp" alt="Flying through the fuselage frames"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/alisimsek55/TAYGUN-Portfolio/main/media/motor.webp" alt="Brushless motor assembling"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Cube Orange+ flight controller</sub></td>
+    <td align="center"><sub>Through the fuselage frames</sub></td>
+    <td align="center"><sub>Brushless motor</sub></td>
+  </tr>
+</table>
+
+`PX4 SITL` `Gazebo` `ROS 2` `MAVLink` `QGroundControl` `Python` `OpenCV`  
+**[See the TAYGUN repo](https://github.com/alisimsek55/TAYGUN-Portfolio)** (the flight code itself is in a private team repo)
+
+## Launchpad, a token launch platform
 
 [![CI](https://github.com/alisimsek55/launchpad/actions/workflows/ci.yml/badge.svg)](https://github.com/alisimsek55/launchpad/actions/workflows/ci.yml)
 
-A pump.fun-style bonding-curve token launchpad on Robinhood Chain (an Arbitrum Orbit L2): Solidity contracts, a Ponder indexer and a Next.js trading UI in one monorepo, deployed end to end on free tiers.
+<a href="https://launchpad-cyan-nu.vercel.app"><img src="https://raw.githubusercontent.com/alisimsek55/launchpad/main/docs/screenshots/demo.gif" width="100%" alt="Launchpad demo: launching a token and trading it on the bonding curve"></a>
 
-<a href="https://launchpad-cyan-nu.vercel.app"><img src="https://raw.githubusercontent.com/alisimsek55/launchpad/main/docs/screenshots/demo.gif" width="640" alt="Launchpad demo: launching a token and trading it on the bonding curve"></a>
+Smart contracts, an indexer and a trading interface, live on the Robinhood Chain testnet.
 
-- **One-transaction graduation:** the buy that fills the curve also opens a full-range Uniswap v3 position and locks the LP NFT, so the creator cannot pull liquidity. Covered by 39 unit and fuzz tests plus 3 invariants (Foundry, on a mainnet fork), all green in CI.
-- **A griefing attack that could block graduation forever:** an attacker could push the pre-created pool's price so far that the correction swap reverts. The fix caps that swap, and a [fuzz test](https://github.com/alisimsek55/launchpad/blob/main/packages/contracts/test/Manipulation.t.sol) throws random manipulations at it.
-- **`block.number` is the L1 block on Arbitrum chains**, so deploy scripts read the L2 head over RPC to give the indexer a correct start block. The live indexer lagged the ~7 blocks/s chain; I measured it, moved the service next to its database and cut per-block cache writes, and a full re-index now takes ~3 minutes.
+- **The last buy opens the real market.** One transaction fills the curve, creates a Uniswap v3 position and locks it, so the creator cannot pull the liquidity.
+- **Closed an attack that could have blocked that step forever**, then wrote a [fuzz test](https://github.com/alisimsek55/launchpad/blob/main/packages/contracts/test/Manipulation.t.sol) that attacks it with random price manipulation.
+- **Cut a full re-index to about 3 minutes** by measuring the delay, moving the service next to its database and reducing writes per block.
 
-Built with Claude Code as an AI pair programmer: I set the product direction, reviewed the decisions and tested the main flows on the live network; the AI did much of the implementation ([details](https://github.com/alisimsek55/launchpad#how-it-was-built)). The indexer runs on a free tier, so the demo's first load can take about a minute.
+`Solidity` `Foundry` `TypeScript` `Next.js` `Ponder` `PostgreSQL`  
+**[Code](https://github.com/alisimsek55/launchpad)** · **[Live demo](https://launchpad-cyan-nu.vercel.app)** (testnet; the first load can take about a minute)
 
-**Stack:** Solidity, Foundry, OpenZeppelin, Uniswap v3 · TypeScript, Next.js 16, React 19, wagmi/viem · Ponder, Hono, PostgreSQL · pnpm + Turborepo · GitHub Actions (CI and a cron keeper) · Vercel, Render, Neon
+## Computer vision
 
-### [Real-time Hand & Face Tracking](https://github.com/alisimsek55/el-yuz-takibi)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alisimsek55/el-yuz-takibi"><img src="https://raw.githubusercontent.com/alisimsek55/el-yuz-takibi/main/docs/ekran-goruntusu.png" alt="Hand and face landmarks tracked live from a webcam"></a>
+      <h3><a href="https://github.com/alisimsek55/el-yuz-takibi">Hand and face tracking</a></h3>
+      <p>A desktop app that tracks landmarks from a webcam in real time. The neural networks run on their own thread and old frames are dropped, so the window stays responsive. Its 15 tests need no camera.</p>
+      <p><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alisimsek55/bean-leaf-disease-cnn"><img src="assets/bean.jpg" alt="Bean leaves before and after background removal"></a>
+      <h3><a href="https://github.com/alisimsek55/bean-leaf-disease-cnn">Bean leaf disease CNN</a></h3>
+      <p>A 16-layer network built from scratch. It reached 97.6% validation accuracy, so I ran control experiments to find out why. It had partly learned which source each photo came from, and the README shows the evidence.</p>
+      <p><code>PyTorch</code> <code>OpenCV</code> <code>scikit-learn</code></p>
+    </td>
+  </tr>
+</table>
 
-[![Tests](https://github.com/alisimsek55/el-yuz-takibi/actions/workflows/tests.yml/badge.svg)](https://github.com/alisimsek55/el-yuz-takibi/actions/workflows/tests.yml)
+## About me
 
-A desktop app that tracks hand and face landmarks from a webcam in real time.
+<p align="center"><img src="assets/terminal.svg?v=4" width="100%" alt="Terminal-style card: my black cat drawn in ASCII next to a short summary"></p>
 
-<a href="https://github.com/alisimsek55/el-yuz-takibi"><img src="https://raw.githubusercontent.com/alisimsek55/el-yuz-takibi/main/docs/ekran-goruntusu.png" width="560" alt="The app tracking a hand (21-point skeleton) and a face (contours and irises) with live counters and FPS"></a>
-
-- **Responsive GUI:** capture and two neural networks run on a worker thread that publishes only the latest frame behind a lock; the Tk main loop is the only code that touches widgets, and stale frames are dropped instead of queuing.
-- **MediaPipe Tasks API:** `HandLandmarker` and `FaceLandmarker` in `VIDEO` mode, with timestamps clamped so two frames in the same millisecond cannot crash the tracker.
-- **Testable without hardware:** landmarks become plain tuples at the boundary and the FPS counter takes an injectable clock, so 15 pytest tests run in CI with no camera or model files.
-
-**Stack:** Python, OpenCV, MediaPipe, Tkinter/ttkbootstrap, pytest, GitHub Actions
-
-### [Bean leaf disease classification with a from-scratch CNN](https://github.com/alisimsek55/bean-leaf-disease-cnn)
-
-[![tests](https://github.com/alisimsek55/bean-leaf-disease-cnn/actions/workflows/tests.yml/badge.svg)](https://github.com/alisimsek55/bean-leaf-disease-cnn/actions/workflows/tests.yml)
-
-A 16-layer CNN designed and trained from scratch in PyTorch to tell common bacterial blight, halo blight and healthy bean leaves apart, built for a university "AI in Agriculture" course.
-
-<a href="https://github.com/alisimsek55/bean-leaf-disease-cnn"><img src="https://raw.githubusercontent.com/alisimsek55/bean-leaf-disease-cnn/main/ciktilar/sekiller/on_isleme_oncesi_sonrasi.png" width="560" alt="Bean leaves before and after preprocessing: raw photo, leaf mask, and the background-removed crop the model sees"></a>
-
-- **Questioning a 97.6% validation accuracy:** each class came mostly from a different image source, so control experiments checked what the model had really learned. The same network identified the image source with 100% accuracy even after background removal, and only 5 of 25 blight leaves from a source it had never seen were classified correctly. The README reports the headline number as an upper bound, not a result.
-- **Leakage-safe split:** near-identical frames of the same leaf are grouped with a perceptual hash and kept on one side of the 70/30 split.
-- **Preprocessing against shortcuts:** leaves are segmented per source (HSV thresholding, GrabCut) and the background is painted black, so the model cannot classify by backdrop.
-
-**Stack:** Python, PyTorch, OpenCV, scikit-learn, pytest, GitHub Actions
-
-### [TAYGUN: fixed-wing UAV capstone](https://github.com/alisimsek55/TAYGUN-Portfolio)
-
-[![Python tests](https://github.com/alisimsek55/TAYGUN-Portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/alisimsek55/TAYGUN-Portfolio/actions/workflows/tests.yml)
-
-A university team project. I work on simulation and software integration: running the aircraft in Gazebo with PX4 SITL, monitoring flight state and telemetry in QGroundControl, and processing the simulated camera feed in Python, including detection and tracking experiments on a marked virtual target (simulation only). The flight code lives in a private team repo; the portfolio repo has a project summary and a standalone, tested telemetry-log summarizer that runs on synthetic data. More in [docs/TAYGUN.md](https://github.com/alisimsek55/alisimsek55/blob/main/docs/TAYGUN.md) (Turkish).
-
-**Stack:** PX4 SITL, Gazebo, QGroundControl, MAVLink, ROS 2, Python, OpenCV
-
-## Languages
+I use AI-assisted development (Claude Code) every day, and I back it with tests and CI.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alisimsek55/alisimsek55/main/assets/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alisimsek55/alisimsek55/main/assets/languages-light.svg">
-  <img src="https://raw.githubusercontent.com/alisimsek55/alisimsek55/main/assets/languages-light.svg" width="480" alt="Languages across my public repositories by bytes of code">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+  <img src="assets/languages-light.svg" width="480" alt="Languages across my public repositories by bytes of code">
 </picture>
-
-<sub>Generated from my public repos by [a small script](https://github.com/alisimsek55/alisimsek55/blob/main/scripts/language_card.py) and a weekly GitHub Action; generated code is excluded ([config](https://github.com/alisimsek55/alisimsek55/blob/main/languages.config.json)).</sub>
-
-## Tech
-
-| Area | Tools I have used in the projects above |
-| --- | --- |
-| Languages | TypeScript, Solidity, Python |
-| Smart contracts | Foundry (unit, fuzz and invariant tests), OpenZeppelin, Uniswap v3 |
-| Web and backend | Next.js, React, wagmi/viem, Ponder, Hono, PostgreSQL, REST and GraphQL |
-| Computer vision and deep learning | OpenCV, MediaPipe, PyTorch, scikit-learn, Tkinter/ttkbootstrap |
-| UAV simulation | PX4 SITL, Gazebo, QGroundControl, MAVLink, ROS 2 |
-| Testing and DevOps | pytest, GitHub Actions, Vercel, Render, Neon, pnpm/Turborepo, Linux |
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ali-%C5%9Fim%C5%9Fek-701a88294)
