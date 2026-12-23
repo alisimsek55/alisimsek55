@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 
 <sub>TAYGUN filmi: 79 saniye, 1080p, sesli. CAD modelinin Blender render'ı, uçuş görüntüsü değil.</sub>
 
-- **Açık kaynak otopilot PX4'te bir hata buldum.** v1.18.0'da Mission modundan Offboard'a geçen sabit kanatlı uçak, enlem 0 boylam 0 noktasından gelen bir çizgiyi izliyordu. Nedenini bulup üç simülasyon loguyla bildirdim; düzeltme [PX4'ün ana koduna alındı](https://github.com/PX4/PX4-Autopilot/pull/30271) ([raporum](https://github.com/PX4/PX4-Autopilot/issues/30130)). [Küçük bir C++ testi](https://github.com/alisimsek55/px4-log-regression) artık bu hatayı uçuş logunda yakalıyor ve CI'ı durduruyor.
+- **Açık kaynak otopilot PX4'te bir hata buldum.** v1.18.0'da Mission modundan Offboard'a geçen sabit kanatlı uçak, enlem 0 boylam 0 noktasından gelen bir çizgiyi izliyordu. Nedenini bulup üç simülasyon loguyla bildirdim; başka bir katkıcının düzeltmesi [PX4'ün ana koduna alındı](https://github.com/PX4/PX4-Autopilot/pull/30271) ([raporum](https://github.com/PX4/PX4-Autopilot/issues/30130)). [Küçük bir C++ testi](https://github.com/alisimsek55/px4-log-regression) artık bu hatayı uçuş logunda yakalıyor ve hata koduyla çıkıyor.
 - **800'den fazla otomatik Python testi**, uçuş yazılımına her push'ta CI'da çalışıyor.
 - **PX4, Gazebo ve QGroundControl MAVLink üzerinden birlikte çalışıyor**; kalkış, eve dönüş ve iniş senaryolarını simülasyonda test ettim.
 - **Kamera görüntüsünü Python'da işliyorum**: Gazebo'daki sanal hedefle algılama ve takip denemeleri.
@@ -67,7 +67,7 @@ Akıllı sözleşmeler, indexer ve alım satım arayüzü; Robinhood Chain testn
     <td width="50%" valign="top">
       <a href="https://github.com/alisimsek55/el-yuz-takibi"><img src="https://raw.githubusercontent.com/alisimsek55/el-yuz-takibi/main/docs/ekran-goruntusu.png" alt="Webcam'den canlı el ve yüz takibi"></a>
       <h3><a href="https://github.com/alisimsek55/el-yuz-takibi">El ve yüz takibi</a></h3>
-      <p>Webcam'den el ve yüz noktalarını gerçek zamanlı izleyen masaüstü uygulaması. Sinir ağları ayrı iş parçacığında çalışıyor, eskiyen kareler atlanıyor; pencere donmuyor. 15 testi kamera gerektirmiyor.</p>
+      <p>Webcam'den el ve yüz noktalarını gerçek zamanlı izleyen masaüstü uygulaması. Sinir ağları ayrı iş parçacığında çalışıyor, eskiyen kareler atlanıyor; pencere donmuyor. Testleri kamera gerektirmiyor.</p>
       <p><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code></p>
     </td>
     <td width="50%" valign="top">

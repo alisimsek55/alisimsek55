@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 
 <sub>The TAYGUN film: 79 seconds, 1080p, with sound. A Blender render of the CAD model, not flight footage.</sub>
 
-- **Found a bug in PX4, the open-source autopilot.** In v1.18.0, a fixed-wing aircraft switched from Mission to Offboard flew along a line from latitude 0, longitude 0. I traced the cause and reported it with three simulation logs; the fix was [merged into PX4](https://github.com/PX4/PX4-Autopilot/pull/30271) ([my report](https://github.com/PX4/PX4-Autopilot/issues/30130)). [A small C++ check](https://github.com/alisimsek55/px4-log-regression) now catches that bug in a flight log and fails CI if it is there.
+- **Found a bug in PX4, the open-source autopilot.** In v1.18.0, a fixed-wing aircraft switched from Mission to Offboard flew along a line from latitude 0, longitude 0. I traced the cause and reported it with three simulation logs; another contributor's fix was [merged into PX4](https://github.com/PX4/PX4-Autopilot/pull/30271) ([my report](https://github.com/PX4/PX4-Autopilot/issues/30130)). [A small C++ check](https://github.com/alisimsek55/px4-log-regression) now catches that bug in a flight log and exits with an error if it is there.
 - **800+ automated Python tests** run in CI on every push to the flight software.
 - **PX4, Gazebo and QGroundControl working together over MAVLink**, with takeoff, return-to-launch and landing scenarios tested in simulation.
 - **Camera feed to Python**: detection and tracking experiments on a virtual target in Gazebo.
@@ -67,7 +67,7 @@ Smart contracts, an indexer and a trading interface, live on the Robinhood Chain
     <td width="50%" valign="top">
       <a href="https://github.com/alisimsek55/el-yuz-takibi"><img src="https://raw.githubusercontent.com/alisimsek55/el-yuz-takibi/main/docs/ekran-goruntusu.png" alt="Hand and face landmarks tracked live from a webcam"></a>
       <h3><a href="https://github.com/alisimsek55/el-yuz-takibi">Hand and face tracking</a></h3>
-      <p>A desktop app that tracks landmarks from a webcam in real time. The neural networks run on their own thread and old frames are dropped, so the window stays responsive. Its 15 tests need no camera.</p>
+      <p>A desktop app that tracks landmarks from a webcam in real time. The neural networks run on their own thread and old frames are dropped, so the window stays responsive. Its tests need no camera.</p>
       <p><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code></p>
     </td>
     <td width="50%" valign="top">
