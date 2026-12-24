@@ -65,7 +65,6 @@ Akıllı sözleşmeler, indexer ve alım satım arayüzü; Robinhood Chain testn
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/alisimsek55/el-yuz-takibi"><img src="https://raw.githubusercontent.com/alisimsek55/el-yuz-takibi/main/docs/ekran-goruntusu.png" alt="Webcam'den canlı el ve yüz takibi"></a>
       <h3><a href="https://github.com/alisimsek55/el-yuz-takibi">El ve yüz takibi</a></h3>
       <p>Webcam'den el ve yüz noktalarını gerçek zamanlı izleyen masaüstü uygulaması. Sinir ağları ayrı iş parçacığında çalışıyor, eskiyen kareler atlanıyor; pencere donmuyor. Testleri kamera gerektirmiyor.</p>
       <p><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code></p>

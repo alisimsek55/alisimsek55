@@ -65,7 +65,6 @@ Smart contracts, an indexer and a trading interface, live on the Robinhood Chain
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/alisimsek55/el-yuz-takibi"><img src="https://raw.githubusercontent.com/alisimsek55/el-yuz-takibi/main/docs/ekran-goruntusu.png" alt="Hand and face landmarks tracked live from a webcam"></a>
       <h3><a href="https://github.com/alisimsek55/el-yuz-takibi">Hand and face tracking</a></h3>
       <p>A desktop app that tracks landmarks from a webcam in real time. The neural networks run on their own thread and old frames are dropped, so the window stays responsive. Its tests need no camera.</p>
       <p><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code></p>
