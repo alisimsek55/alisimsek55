@@ -49,7 +49,7 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 
 <!-- okul-film -->
 
-<a href="https://github.com/alisimsek55/okul-3b/releases/tag/film"><img src="assets/okul-film.jpg" width="100%" alt="Play the 3rd Floor film: TAYGUN flies through a ring in the 3D atrium"></a>
+https://github.com/user-attachments/assets/ecbe559c-a56e-4230-a91a-39b628046e08
 
 <!-- /okul-film -->
 
