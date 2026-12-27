@@ -86,7 +86,7 @@ Smart contracts, an indexer and a trading interface, live on the Robinhood Chain
     <td width="50%" valign="top">
       <a href="https://github.com/alisimsek55/bean-leaf-disease-cnn"><img src="assets/bean.jpg" alt="Bean leaves before and after background removal"></a>
       <h3><a href="https://github.com/alisimsek55/bean-leaf-disease-cnn">Bean leaf disease CNN</a></h3>
-      <p>A 16-layer network built from scratch. It reached 97.6% validation accuracy, so I ran control experiments to find out why. It had partly learned which source each photo came from, and the README shows the evidence.</p>
+      <p>A 16-layer network built from scratch. It reached 96.6% validation accuracy, so I ran control experiments to find out why. It had partly learned which source each photo came from, and the README shows the evidence.</p>
       <p><code>PyTorch</code> <code>OpenCV</code> <code>scikit-learn</code></p>
     </td>
   </tr>
