@@ -47,10 +47,17 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 
 ## 3. Kat, üniversitemin gezilebilir 3B modeli
 
-<a href="https://alisimsek55.github.io/okul-3b/"><img src="https://raw.githubusercontent.com/alisimsek55/okul-3b/main/onizleme.jpg" width="100%" alt="3B modelin cam çatılı atriyumu, halka lambalar ve tuğla duvarlar"></a>
+<!-- okul-film -->
 
-OSTİM Teknik Üniversitesi'nin en üst katı. 360° videodan kuruldu, tarayıcıda gezilir. Kurulum gerekmez.
+<a href="https://github.com/alisimsek55/okul-3b/releases/tag/film"><img src="assets/okul-film.jpg" width="100%" alt="3. Kat filmini izle: TAYGUN 3B atriyumda halkadan geçiyor"></a>
 
+<!-- /okul-film -->
+
+<sub>3. Kat filmi: 88 saniye, 1080p, sesli. Gerçek çekimle açılır, sonra 3B modele geçer. [Tam kalite](https://github.com/alisimsek55/okul-3b/releases/tag/film)</sub>
+
+OSTİM Teknik Üniversitesi'nin en üst katı, tarayıcıda gezilir. Kurulum gerekmez. Üç kişilik ekip projemiz.
+
+- **Bir yürüyüşten bir kat:** 360° kamerayla tek seferde çekilen 12 dk 40 sn'lik görüntüden 1.732 kamera konumu çıktı. Ölçülü yüzey modeli bunlara göre kuruldu, gerçek fotoğraflarla kaplandı.
 - **Yürü:** dersliklerde, koridorlarda ve atriyumda gez ya da haritadan ışınlan.
 - **TAYGUN ile uç:** İHA'mızla 38 halkadan geçerek bütün katı dolaş.
 - **Afiş gizemini çöz:** 11 afişin her birinde bir harf saklı.
