@@ -45,6 +45,20 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 `PX4 SITL` `Gazebo` `ROS 2` `MAVLink` `QGroundControl` `Python` `C++` `OpenCV`  
 **[See the TAYGUN repo](https://github.com/alisimsek55/TAYGUN-Portfolio)** (the flight code itself is in a private team repo)
 
+## 3rd Floor, a walkable 3D model of my university
+
+<a href="https://alisimsek55.github.io/okul-3b/"><img src="https://raw.githubusercontent.com/alisimsek55/okul-3b/main/onizleme.jpg" width="100%" alt="The glass-roofed atrium of the 3D model, with ring lights and brick walls"></a>
+
+The top floor of OSTİM Technical University, built from 360° video and explored in the browser. No install needed.
+
+- **Walk** through the classrooms, corridors and atrium, or teleport from the map.
+- **Fly TAYGUN**, our UAV, through 38 rings around the whole floor.
+- **Solve the poster mystery**: 11 posters, each hiding one letter.
+- **Streams by area** instead of loading everything at once, on desktop and phone.
+
+`PlayCanvas` `WebGL 2` `JavaScript` `Python` `Blender`
+**[Open the 3D model](https://alisimsek55.github.io/okul-3b/)** (best on a computer, interface in Turkish)
+
 ## Launchpad, a token launch platform
 
 [![CI](https://github.com/alisimsek55/launchpad/actions/workflows/ci.yml/badge.svg)](https://github.com/alisimsek55/launchpad/actions/workflows/ci.yml)

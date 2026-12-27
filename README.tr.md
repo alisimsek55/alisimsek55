@@ -45,6 +45,20 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 `PX4 SITL` `Gazebo` `ROS 2` `MAVLink` `QGroundControl` `Python` `C++` `OpenCV`  
 **[TAYGUN reposuna bak](https://github.com/alisimsek55/TAYGUN-Portfolio)** (uçuş kodu ekibin özel reposunda)
 
+## 3. Kat, üniversitemin gezilebilir 3B modeli
+
+<a href="https://alisimsek55.github.io/okul-3b/"><img src="https://raw.githubusercontent.com/alisimsek55/okul-3b/main/onizleme.jpg" width="100%" alt="3B modelin cam çatılı atriyumu, halka lambalar ve tuğla duvarlar"></a>
+
+OSTİM Teknik Üniversitesi'nin en üst katı. 360° videodan kuruldu, tarayıcıda gezilir. Kurulum gerekmez.
+
+- **Yürü:** dersliklerde, koridorlarda ve atriyumda gez ya da haritadan ışınlan.
+- **TAYGUN ile uç:** İHA'mızla 38 halkadan geçerek bütün katı dolaş.
+- **Afiş gizemini çöz:** 11 afişin her birinde bir harf saklı.
+- **Bölge bölge yüklenir:** bilgisayarda da telefonda da hepsi bir anda inmez.
+
+`PlayCanvas` `WebGL 2` `JavaScript` `Python` `Blender`
+**[3B modeli aç](https://alisimsek55.github.io/okul-3b/)** (en iyisi bilgisayarda)
+
 ## Launchpad, token çıkarma platformu
 
 [![CI](https://github.com/alisimsek55/launchpad/actions/workflows/ci.yml/badge.svg)](https://github.com/alisimsek55/launchpad/actions/workflows/ci.yml)
