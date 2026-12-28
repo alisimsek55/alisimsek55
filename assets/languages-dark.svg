@@ -1,21 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="88" viewBox="0 0 480 88" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="110" viewBox="0 0 480 110" role="img" aria-labelledby="t d">
 <title id="t">Languages</title>
-<desc id="d">Python 69.5%, TypeScript 18.2%, Solidity 11.9%, Other 0.4%</desc>
+<desc id="d">Python 47.9%, JavaScript 30.4%, TypeScript 12.3%, Solidity 8.1%, Other 1.3%</desc>
 <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;}</style>
 <defs><clipPath id="bar"><rect x="0" y="2" width="480" height="8" rx="4.0"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="0.00" y="2" width="329.43" height="8" fill="#3572A5"/>
-<rect x="331.43" y="2" width="86.27" height="8" fill="#3178c6"/>
-<rect x="419.70" y="2" width="56.41" height="8" fill="#AA6746"/>
-<rect x="478.10" y="2" width="1.90" height="8" fill="#8b949e"/>
+<rect x="0.00" y="2" width="226.09" height="8" fill="#3572A5"/>
+<rect x="228.09" y="2" width="143.49" height="8" fill="#f1e05a"/>
+<rect x="373.58" y="2" width="58.06" height="8" fill="#3178c6"/>
+<rect x="433.63" y="2" width="38.23" height="8" fill="#AA6746"/>
+<rect x="473.86" y="2" width="6.14" height="8" fill="#8b949e"/>
 </g>
 <circle cx="4" cy="26" r="4" fill="#3572A5"/>
-<text x="14" y="30" font-size="12"><tspan font-weight="600" fill="#f0f6fc">Python</tspan><tspan dx="6" fill="#9198a1">69.5%</tspan></text>
-<circle cx="244" cy="26" r="4" fill="#3178c6"/>
-<text x="254" y="30" font-size="12"><tspan font-weight="600" fill="#f0f6fc">TypeScript</tspan><tspan dx="6" fill="#9198a1">18.2%</tspan></text>
-<circle cx="4" cy="48" r="4" fill="#AA6746"/>
-<text x="14" y="52" font-size="12"><tspan font-weight="600" fill="#f0f6fc">Solidity</tspan><tspan dx="6" fill="#9198a1">11.9%</tspan></text>
-<circle cx="244" cy="48" r="4" fill="#8b949e"/>
-<text x="254" y="52" font-size="12"><tspan font-weight="600" fill="#f0f6fc">Other</tspan><tspan dx="6" fill="#9198a1">0.4%</tspan></text>
-<text x="0" y="80" font-size="11" fill="#9198a1">Across 6 public repos · by bytes of code · updated 2026-12-14</text>
+<text x="14" y="30" font-size="12"><tspan font-weight="600" fill="#f0f6fc">Python</tspan><tspan dx="6" fill="#9198a1">47.9%</tspan></text>
+<circle cx="244" cy="26" r="4" fill="#f1e05a"/>
+<text x="254" y="30" font-size="12"><tspan font-weight="600" fill="#f0f6fc">JavaScript</tspan><tspan dx="6" fill="#9198a1">30.4%</tspan></text>
+<circle cx="4" cy="48" r="4" fill="#3178c6"/>
+<text x="14" y="52" font-size="12"><tspan font-weight="600" fill="#f0f6fc">TypeScript</tspan><tspan dx="6" fill="#9198a1">12.3%</tspan></text>
+<circle cx="244" cy="48" r="4" fill="#AA6746"/>
+<text x="254" y="52" font-size="12"><tspan font-weight="600" fill="#f0f6fc">Solidity</tspan><tspan dx="6" fill="#9198a1">8.1%</tspan></text>
+<circle cx="4" cy="70" r="4" fill="#8b949e"/>
+<text x="14" y="74" font-size="12"><tspan font-weight="600" fill="#f0f6fc">Other</tspan><tspan dx="6" fill="#9198a1">1.3%</tspan></text>
+<text x="0" y="102" font-size="11" fill="#9198a1">Across 8 public repos · by bytes of code · updated 2026-12-28</text>
 </svg>
