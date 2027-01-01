@@ -8,7 +8,7 @@
 
 <br>
 
-Ben **Ali**, Ankara’da OSTİM Teknik Üniversitesi’nde Yazılım Mühendisliği son sınıf öğrencisiyim. İHA simülasyonu, görüntü işleme ve web yazılımı üzerinde çalışıyorum.
+Ben **Ali**, Ankara’da OSTİM Teknik Üniversitesi’nde Yazılım Mühendisliği son sınıf öğrencisiyim. Web uygulamaları, görüntü işleme araçları ve simülasyon yazılımları geliştiriyorum.
 
 ## Seçtiğim işler
 

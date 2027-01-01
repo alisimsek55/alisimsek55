@@ -8,7 +8,7 @@
 
 <br>
 
-I’m **Ali**, a final-year Software Engineering student at OSTİM Technical University in Ankara. I work on UAV simulation, computer vision and web software.
+I’m **Ali**, a final-year Software Engineering student at OSTİM Technical University in Ankara. I build web applications, computer vision tools and simulation software.
 
 ## Selected work
 
