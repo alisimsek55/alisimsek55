@@ -1,6 +1,7 @@
 <p align="center"><img src="assets/hero.webp" width="100%" alt="Ali Şimşek, Yazılım Mühendisliği öğrencisi. TAYGUN uçağı 501 parçasına ayrılıp yeniden birleşiyor."></p>
 
 <p align="center">
+  <a href="https://alisimsek55.github.io/?dil=tr"><b>Portföy</b></a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/ali-%C5%9Fim%C5%9Fek-701a88294"><b>LinkedIn</b></a> &nbsp; / &nbsp;
   <a href="mailto:alisimsek556082@gmail.com"><b>E-posta</b></a> &nbsp; / &nbsp;
   <a href="README.md"><b>English</b></a>

@@ -1,6 +1,7 @@
 <p align="center"><img src="assets/hero.webp" width="100%" alt="Ali Şimşek, Software Engineering student. The TAYGUN aircraft separates into its 501 parts and comes back together."></p>
 
 <p align="center">
+  <a href="https://alisimsek55.github.io/?dil=en"><b>Portfolio</b></a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/ali-%C5%9Fim%C5%9Fek-701a88294"><b>LinkedIn</b></a> &nbsp; / &nbsp;
   <a href="mailto:alisimsek556082@gmail.com"><b>Email</b></a> &nbsp; / &nbsp;
   <a href="README.tr.md"><b>Türkçe</b></a>
