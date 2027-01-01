@@ -10,8 +10,6 @@
 
 I’m **Ali**, a final-year Software Engineering student at OSTİM Technical University in Ankara. I work on UAV simulation, computer vision and web software.
 
-I’m looking for a software engineering internship or junior role.
-
 ## Selected work
 
 <table>

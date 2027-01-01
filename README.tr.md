@@ -10,8 +10,6 @@
 
 Ben **Ali**, Ankara’da OSTİM Teknik Üniversitesi’nde Yazılım Mühendisliği son sınıf öğrencisiyim. İHA simülasyonu, görüntü işleme ve web yazılımı üzerinde çalışıyorum.
 
-Yazılım stajı ya da junior pozisyon arıyorum.
-
 ## Seçtiğim işler
 
 <table>
