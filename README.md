@@ -16,7 +16,7 @@ I’m **Ali**, a final-year Software Engineering student at OSTİM Technical Uni
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/alisimsek55/px4-log-regression">PX4 log regression check</a></h3>
-      <p>I found and reported a PX4 bug that sent fixed-wing aircraft off course. This C++ tool catches it in a flight log and fails the CI run.</p>
+      <p>I found and reported a PX4 bug that sent a simulated fixed-wing aircraft off course. This C++ tool catches it in a flight log and fails the CI run.</p>
       <p><sub>C++17, CMake, Python, GitHub Actions</sub></p>
       <p><a href="https://github.com/alisimsek55/px4-log-regression"><b>Code</b></a> · <a href="https://github.com/PX4/PX4-Autopilot/issues/30130"><b>Bug report</b></a></p>
     </td>

@@ -16,7 +16,7 @@ Ben **Ali**, Ankara’da OSTİM Teknik Üniversitesi’nde Yazılım Mühendisli
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/alisimsek55/px4-log-regression">PX4 uçuş logu testi</a></h3>
-      <p>PX4’te sabit kanatlı uçağı rotasından çıkaran bir hata bulup bildirdim. Bu C++ aracı aynı hatayı uçuş logunda yakalayıp CI’ı durduruyor.</p>
+      <p>Simülasyonda sabit kanatlı uçağı rotasından çıkaran bir PX4 hatası bulup bildirdim. Bu C++ aracı aynı hatayı uçuş logunda yakalayıp CI’ı durduruyor.</p>
       <p><sub>C++17, CMake, Python, GitHub Actions</sub></p>
       <p><a href="https://github.com/alisimsek55/px4-log-regression"><b>Kod</b></a> · <a href="https://github.com/PX4/PX4-Autopilot/issues/30130"><b>Hata raporu</b></a></p>
     </td>
@@ -24,7 +24,7 @@ Ben **Ali**, Ankara’da OSTİM Teknik Üniversitesi’nde Yazılım Mühendisli
       <h3><a href="https://alisimsek55.github.io/okul-3b/">Okul 3B</a></h3>
       <p>Üniversitemin bir katı, tarayıcıda gezilen 3B model olarak. Tek bir 360° videodan üretildi. Üç kişilik ekip projesi.</p>
       <p><sub>PlayCanvas, JavaScript, Python, Blender</sub></p>
-      <p><a href="https://alisimsek55.github.io/okul-3b/"><b>Modeli aç</b></a> · <a href="https://github.com/alisimsek55/okul-3b"><b>Depo ve film</b></a></p>
+      <p><a href="https://alisimsek55.github.io/okul-3b/"><b>Modeli aç</b></a> · <a href="https://github.com/alisimsek55/okul-3b/blob/main/README.tr.md"><b>Depo ve film</b></a></p>
     </td>
   </tr>
   <tr>
@@ -57,11 +57,11 @@ https://github.com/user-attachments/assets/d2413629-fadf-4f3b-bbf5-0b66458a3ad3
 
 <sub>79 saniye, sesli. CAD modelinin render’ı, uçuş görüntüsü değil.</sub>
 
-[Proje sayfası](https://github.com/alisimsek55/TAYGUN-Portfolio)
+[Proje sayfası](https://github.com/alisimsek55/TAYGUN-Portfolio/blob/main/README.tr.md)
 
 ## Diğerleri
 
-| Proje | Ne |
+| Proje | Açıklama |
 | :--- | :--- |
 | [Fasulye yaprağı CNN](https://github.com/alisimsek55/bean-leaf-disease-cnn) | PyTorch’ta sıfırdan kurulan sınıflandırıcı ve başarısının gerçek olup olmadığını sınayan deneyler. |
 | [Banka pazarlama sınıflandırması](https://github.com/alisimsek55/bank-marketing-ml-classification) | Dengesiz veride altı sınıflandırıcının karşılaştırması. Ekip ödevi. |
